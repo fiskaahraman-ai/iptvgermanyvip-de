@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="400"
+   height="69.742523"
+   viewBox="0 0 105.83333 18.45271"
+   version="1.1"
+   id="svg41371"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="RTL Logo 2020.svg">
+  <defs
+     id="defs41365" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.1655145"
+     inkscape:cx="222.14919"
+     inkscape:cy="6.714945"
+     inkscape:document-units="px"
+     inkscape:current-layer="svg41371"
+     showgrid="false"
+     units="px"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1920"
+     inkscape:window-height="1001"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata41368">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <path
+     inkscape:connector-curvature="0"
+     id="path1914"
+     d="M 35.296039,18.45271 H 0 V 0 h 35.296039 z m 0,0"
+     style="fill:#e6174a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1916"
+     d="M 70.537268,18.45271 H 35.259464 V 0 h 35.277804 z m 0,0"
+     style="fill:#f5911c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1918"
+     d="M 105.83333,18.45271 H 70.555529 V 0 h 35.277801 z m 0,0"
+     style="fill:#306691;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1920"
+     d="M 5.815607,3.18215 V 15.16094 L 6.58374,18.45271 H 35.259517 V 15.01456 L 28.127148,5.39498 Z m 0,0"
+     style="fill:#c21c45;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1922"
+     d="m 64.099855,3.18215 -22.95162,2.8164 2.523797,12.45416 h 26.865236 v -6.69343 z m 0,0"
+     style="fill:#d18223;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1924"
+     d="m 24.597505,10.57059 c 0,0 3.895369,0.20172 3.858807,-3.9686 C 28.419152,2.43233 24.378028,2.70665 24.378028,2.70665 H 5.815607 v 12.03359 h 8.888033 v -3.85871 l 1.847103,0.0398 4.535448,3.82222 h 9.290347 z M 18.964748,8.15657 H 14.70364 V 5.46824 h 4.44397 c 0,0 0.823076,0.31054 0.877886,1.33494 0.05441,1.04178 -1.060762,1.35339 -1.060762,1.35339"
+     style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1926"
+     d="m 41.148235,3.18215 v 2.8164 h 6.784891 v 9.25383 h 9.509825 v -9.2172 l 6.656904,0.0929 V 3.18361 Z m 0,0"
+     style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1928"
+     d="m 86.905121,3.14566 -10.168166,12.03346 0.877885,3.27359 h 26.71894 l -4.334289,-5.83386 h -7.790776 z m 0,0"
+     style="fill:#2e577a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+  <path
+     inkscape:connector-curvature="0"
+     id="path1930"
+     d="m 76.736955,3.21878 v 12.0336 H 99.999438 V 12.60054 H 86.941683 V 3.21878 Z m 0,0"
+     style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:4.68175888" />
+</svg>

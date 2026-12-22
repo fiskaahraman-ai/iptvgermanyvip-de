@@ -1,12 +1,12 @@
 // Sitemaps werden bei jedem Build aus den Inhaltsdaten erzeugt. lastmod = Feld `updated` des Eintrags.
 import { site } from '@/config/site';
 import { meta } from '@/data/meta';
-import { guides } from '@/data/guides';
+import { guides, guidePath } from '@/data/guides';
 import { posts } from '@/data/posts';
 
 export function sitemapGroups() {
   const pages = Object.values(meta).filter((m) => m.path && !m.noindex).map((m) => ({ path: m.path, lastmod: m.updated }));
-  const einrichten = guides.map((g) => ({ path: `/iptv-einrichten/iptv-${g.key}/`, lastmod: g.updated }));
+  const einrichten = guides.map((g) => ({ path: guidePath(g), lastmod: g.updated }));
   const blog = posts.map((p) => ({ path: `/blog/${p.slug}/`, lastmod: p.updated }));
   return { pages, guides: einrichten, posts: blog };
 }

@@ -12,3 +12,8 @@ iptv abo kosten, iptv gratis testen, senderliste, iptv anleitung, iptv buffering
 
 ## Nicht verwendet
 Alle Begriffe aus dem Strafen-/Rechtsfragen-Umfeld, Bundesliga/Sky/DAZN-Bezüge, "legal", "lizenziert", "offiziell".
+
+## Upgrade 22. Dezember 2026
+Hauptsekundär der Startseite: iptv germany (Marke und Domain), in Titel, Meta, Hero-Alt, H2 "IPTV Germany: deutsche Sender nach Kategorien", erstem Absatz und Footer-Markenzeile.
+Neue Fokus-Keywords: iptv anbieter deutschland, iptv kaufen, iptv abo, iptv 4k, m3u liste deutsch, iptv box, iptv app, ard zdf iptv, rtl sender iptv, prosieben iptv, nachrichtensender iptv, kinder sender iptv, iptv österreich, iptv schweiz, iptv samsung tv einrichten, iptv lg tv einrichten, iptv android tv einrichten, iptv apple tv einrichten, iptv mag box einrichten, iptv formuler einrichten, iptv handy einrichten, iptv pc einrichten, iptv smarters pro einrichten, tivimate einrichten, ibo player einrichten, smart iptv einrichten, iptv epg, iptv vpn, beste iptv app.
+Nicht verwendet: alle Strafe-, Rechts-, Bundesliga-, Sky- und DAZN-Begriffe; "legal", "lizenziert", "offiziell", "autorisiert", "Partner".

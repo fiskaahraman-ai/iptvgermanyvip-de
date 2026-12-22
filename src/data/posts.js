@@ -1,7 +1,8 @@
 // Drei Ratgeber-Artikel. Fakten und Quellen: research-notes/iptvgermanyvip-de.md
 import { terms } from '../config/site.js';
+import { morePosts } from './posts2.js';
 
-export const posts = [
+const basePosts = [
   {
     slug: 'iptv-ruckelt',
     published: '2026-12-21', updated: '2026-12-21',
@@ -65,9 +66,9 @@ export const posts = [
         ['Ruckeln nach Stunden', 'Zu wenig Arbeitsspeicher', 'Gerät neu starten, Cache leeren, Senderliste verkleinern'],
       ] },
       { t: 'h2', x: 'Wann Sie uns schreiben sollten' },
-      { t: 'p', x: 'Wenn IPTV ruckelt, hilft die Prüfliste meist schon weiter; wenn IPTV ruckelt und alle Punkte erledigt sind, melden Sie sich bitte. Haben Sie die Prüfliste durchlaufen und das Problem bleibt, schreiben Sie dem Support auf WhatsApp: Gerät, App, Sender, Uhrzeit und was Sie schon getestet haben. So lässt sich klären, warum IPTV ruckelt. Mit diesen vier Angaben lässt sich meist in einer Antwort eingrenzen, wo der Fehler liegt. Eine Anleitung für Ihr Gerät finden Sie in der [Einrichten-Übersicht](/iptv-einrichten/).' },
+      { t: 'p', x: 'Wenn IPTV ruckelt, hilft die Prüfliste meist schon weiter; sind alle Punkte erledigt, melden Sie sich bitte. Haben Sie die Prüfliste durchlaufen und das Problem bleibt, schreiben Sie dem Support auf WhatsApp: Gerät, App, Sender, Uhrzeit und was Sie schon getestet haben. So lässt sich klären, warum IPTV ruckelt. Mit diesen vier Angaben lässt sich meist in einer Antwort eingrenzen, wo der Fehler liegt. Eine Anleitung für Ihr Gerät finden Sie in der [Einrichten-Übersicht](/iptv-einrichten/).' },
       { t: 'p', x: terms.refund + ' Die Bedingungen stehen in den [AGB](/agb/). Vor dem Kauf können Sie den Zugang kostenlos prüfen: Fragen Sie den Testzugang an ([Kostenlos: der IPTV-Test im Überblick](/iptv-test-kostenlos/)) und gehen Sie die Prüfliste auf Ihrem eigenen Fernseher durch.' },
-      { t: 'h2', x: 'Häufige Fragen, wenn IPTV ruckelt' },
+      { t: 'h2', x: 'Häufige Fragen zum Ruckeln im Bild' },
       { t: 'faq', items: [
         { q: 'Warum ruckelt IPTV nur abends?', a: 'Abends sind mehr Geräte im Haushalt aktiv, und die Leitung wird stärker genutzt. Pausieren Sie andere Downloads und prüfen Sie die Auslastung im Router.' },
         { q: 'Hilft ein anderer Router wirklich?', a: 'Nur, wenn der alte Router das Problem ist. Prüfen Sie zuerst Kabel, Abstand und das 5-GHz-Band. Ein neuer Router löst keine Probleme, die vom Gerät oder der App kommen.' },
@@ -180,5 +181,32 @@ export const posts = [
     ],
   },
 ];
+
+// Zusätzliche Bilder und Weiterlesen-Karten für die ersten drei Artikel (Upgrade 22. Dezember 2026)
+const beforeH2 = (post, k, blocks) => {
+  let n = -1;
+  const idx = post.blocks.findIndex((b) => b.t === 'h2' && ++n === k);
+  post.blocks.splice(idx < 0 ? post.blocks.length : idx, 0, ...blocks);
+};
+const extend = (slug, inserts, more, heading = 'Weiterlesen im IPTV Ratgeber', closing = '') => {
+  const p = basePosts.find((x) => x.slug === slug);
+  inserts.sort((a, b) => b[0] - a[0]).forEach(([k, blocks]) => beforeH2(p, k, blocks));
+  p.blocks.push({ t: 'h2', x: heading }, { t: 'related', keys: more });
+  if (closing) p.blocks.push({ t: 'p', x: closing });
+  p.updated = '2026-12-22';
+};
+extend('iptv-ruckelt', [
+  [2, [{ t: 'img', name: 'iptv-bandbreite-ethernet-wlan-vergleich', caption: 'Ein LAN-Kabel ist stabiler als WLAN, besonders abends.' }]],
+  [4, [{ t: 'img', name: 'iptv-box-anschluss-router-hdmi-diagramm', caption: 'Der kürzeste Weg vom Router zum Gerät hat die wenigsten Fehlerquellen.' }]],
+  [6, [{ t: 'img', name: 'iptv-vpn-tunnel-geschwindigkeit-diagramm', caption: 'Auch ein VPN kann das Bild bremsen, wenn der Weg der Daten länger wird.' }]],
+], ['bandbreite', 'epg', 'vpn'], 'Weiterlesen im IPTV Ratgeber', 'Wenn IPTV ruckelt und die Prüfliste nicht reicht, helfen diese Beiträge weiter.');
+extend('iptv-bandbreite-4k', [
+  [2, [{ t: 'img', name: 'iptv-4k-bandbreite-balken-diagramm', caption: 'Richtwerte je Auflösung im Vergleich, gerechnet pro Stream.' }]],
+], ['vier', 'ruckelt', 'vpn']);
+extend('m3u-playlist-iptv-xtream-codes', [
+  [2, [{ t: 'img', name: 'm3u-adresse-in-der-app-eintragen-diagramm', caption: 'Bei M3U tragen Sie eine Adresse statt dreier Felder ein.' }]],
+], ['m3u', 'handy', 'bestapp']);
+
+export const posts = [...basePosts, ...morePosts];
 
 export const postBySlug = (slug) => posts.find((p) => p.slug === slug);

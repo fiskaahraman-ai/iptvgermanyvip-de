@@ -2,8 +2,8 @@ import Link from '@/components/Link';
 import JsonLd from '@/components/JsonLd';
 import DevicePicker from '@/components/DevicePicker';
 import { PageHead, Section, SectionHead, CtaBand } from '@/components/Shell';
-import { Cards } from '@/components/Blocks';
-import { guides } from '@/data/guides';
+import { Cards, Figs } from '@/components/Blocks';
+import { guides, guidePath } from '@/data/guides';
 import { meta } from '@/data/meta';
 import { buildMetadata, organization, website, webpage, breadcrumb, graph } from '@/lib/seo';
 import { rich } from '@/lib/rich';
@@ -28,7 +28,8 @@ export default function Hub() {
       </Section>
       <Section alt>
         <SectionHead title="Alle Anleitungen im Überblick" />
-        <Cards cols={3} items={guides.map((g) => ({ title: g.device, body: `${g.pickHint}. Mit Menünamen, Fehlertabelle und dem Datum der letzten Prüfung.`, href: `/iptv-einrichten/iptv-${g.key}/`, linkText: `${g.device}: IPTV Schritt für Schritt einrichten` }))} />
+        <Figs items={[{ name: 'smart-tv-iptv-einrichten-fernseher', caption: 'Samsung und LG zeigen Apps im eigenen Store.' }, { name: 'iptv-box-set-top-box-fernbedienung', caption: 'Boxen und Sticks bringen ihren eigenen Player mit.' }]} />
+        <Cards cols={3} items={guides.map((g) => ({ title: `${g.kw}: ${g.pickHint}`, body: 'Mit Menünamen, Fehlertabelle und dem Datum der letzten Prüfung.', href: guidePath(g), linkText: `Zur Anleitung für ${g.device}` }))} />
       </Section>
       <Section narrow>
         <h2>Was Sie vor dem Einrichten bereithalten</h2>
@@ -42,7 +43,7 @@ export default function Hub() {
         <h2>IPTV einrichten und danach bestellen</h2>
         <p>{rich('Die Preise für 3, 6 und 12 Monate stehen unter [Preise des IPTV-Abos](/iptv-abo-preise/). Offene Punkte klären die [Fragen zu IPTV und Einrichtung](/faq/).')}</p>
       </Section>
-      <CtaBand title="Hilfe beim IPTV einrichten" text="Wenn Sie IPTV einrichten und an einem Schritt hängen, schreiben Sie uns Ihr Gerät und den Schritt." waText="Guten Tag, ich brauche Hilfe bei der Einrichtung. Mein Gerät ist: " waLabel="Hilfe auf WhatsApp" />
+      <CtaBand title="Hilfe bei der Einrichtung" text="Wenn Sie bei der Einrichtung an einem Schritt hängen, schreiben Sie uns Ihr Gerät und den Schritt." waText="Guten Tag, ich brauche Hilfe bei der Einrichtung. Mein Gerät ist: " waLabel="Hilfe auf WhatsApp" />
     </>
   );
 }

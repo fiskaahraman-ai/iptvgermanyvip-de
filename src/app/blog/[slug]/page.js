@@ -52,7 +52,7 @@ export default async function Post({ params }) {
         </div>
       </div>
       <Section>
-        <div className="gv-post-body gv-prose gv-narrow"><Blocks blocks={p.blocks} /></div>
+        <div className="gv-post-body gv-prose gv-narrow"><Blocks blocks={p.blocks} eagerFirst /></div>
       </Section>
       <CtaBand title="Auf dem eigenen Fernseher prüfen" text="Fragen Sie einen kostenlosen Test an und gehen Sie die Schritte des Artikels auf Ihrem Gerät durch." waText="Guten Tag, ich möchte IPTV Germany VIP kostenlos testen. Mein Gerät ist: " waLabel="Test auf WhatsApp anfragen" href="/blog/" hrefLabel="Weitere Beiträge" />
     </>

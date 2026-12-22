@@ -36,6 +36,10 @@ export const nav = {
   more: [
     { href: '/iptv-test-kostenlos/', label: 'Kostenlos testen' },
     { href: '/deutsches-fernsehen-im-ausland/', label: 'Deutsches Fernsehen im Ausland' },
+    { href: '/iptv-app/', label: 'IPTV App' },
+    { href: '/iptv-anbieter-deutschland/', label: 'IPTV Anbieter prüfen' },
+    { href: '/iptv-oesterreich/', label: 'IPTV Österreich' },
+    { href: '/iptv-schweiz/', label: 'IPTV Schweiz' },
     { href: '/faq/', label: 'Häufige Fragen' },
     { href: '/ueber-uns/', label: 'Über uns' },
     { href: '/kontakt/', label: 'Kontakt' },

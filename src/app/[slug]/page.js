@@ -9,7 +9,7 @@ import { meta } from '@/data/meta';
 import { buildMetadata, organization, website, webpage, breadcrumb, graph } from '@/lib/seo';
 
 export const dynamicParams = false;
-export const generateStaticParams = () => [...Object.keys(pages), ...Object.keys(legalPages)].map((slug) => ({ slug }));
+export const generateStaticParams = () => [...Object.keys(pages).filter((k) => k !== 'iptv-app'), ...Object.keys(legalPages)].map((slug) => ({ slug }));
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -29,7 +29,7 @@ export default async function Page({ params }) {
       <>
         <JsonLd data={graph(organization(), website(), webpage({ path: m.path, title: m.title, description: m.description, updated: m.updated }), breadcrumb(crumbs))} />
         <PageHead crumbs={crumbs} h1={p.h1} lead={p.lead} />
-        <Section narrow><Blocks blocks={p.blocks} /></Section>
+        <Section narrow><Blocks blocks={p.blocks} eagerFirst /></Section>
       </>
     );
   }

@@ -4,7 +4,9 @@ import PricingCards from '@/components/PricingCards';
 import DevicePicker from '@/components/DevicePicker';
 import JsonLd from '@/components/JsonLd';
 import { Section, SectionHead, CtaBand } from '@/components/Shell';
-import { Cards, Faq } from '@/components/Blocks';
+import { Cards, Faq, Logos, Posters, Figs } from '@/components/Blocks';
+import { posters } from '@/data/images';
+import { topicLinks } from '@/data/links';
 import { IconChat } from '@/components/Icons';
 import { stage } from '@/data/images';
 import { meta } from '@/data/meta';
@@ -27,7 +29,7 @@ export default function Home() {
         <div className="gv-wrap gv-hero-text">
           <p className="gv-eyebrow">IPTV Germany VIP</p>
           <h1>Ihr IPTV Deutschland für jedes Gerät, in Minuten eingerichtet</h1>
-          <p className="gv-lead">IPTV Deutschland bedeutet hier: deutsche Sender, eine Anleitung mit den echten Menünamen für Ihr Gerät und Hilfe auf Deutsch per WhatsApp. Erst testen, dann entscheiden.</p>
+          <p className="gv-lead">IPTV Deutschland bedeutet bei IPTV Germany VIP: deutsche Sender, eine Anleitung mit den echten Menünamen für Ihr Gerät und Hilfe auf Deutsch per WhatsApp. Erst testen, dann entscheiden.</p>
           <div className="gv-hero-actions">
             <a className="gv-btn" href={waLink(wa.trial)} target="_blank" rel="noopener noreferrer"><IconChat width={20} height={20} /> Kostenlos testen</a>
             <Link className="gv-btn gv-btn--ghost" href="/iptv-abo-preise/">Preise ansehen</Link>
@@ -50,17 +52,19 @@ export default function Home() {
       </Section>
 
       <Section alt id="geraet-waehlen">
-        <SectionHead title="Gerät wählen, Anleitung starten" intro="Klappen Sie Ihr Gerät auf und sehen Sie die ersten Schritte. Die ganze Anleitung öffnet sich mit einem Klick. Eine Übersicht aller Geräte steht auf der Seite [IPTV Geräte kompatibel](/iptv-geraete-kompatibel/)." />
+        <SectionHead title="Gerät wählen, Anleitung starten" intro="Klappen Sie Ihr Gerät auf und sehen Sie die ersten Schritte. Die ganze Anleitung öffnet sich mit einem Klick. Eine Übersicht aller Geräte steht auf der Seite [Mehr zu IPTV Geräte kompatibel](/iptv-geraete-kompatibel/)." />
         <DevicePicker />
       </Section>
 
       <Section id="sender">
-        <SectionHead title="Deutsche Sender nach Kategorien" intro="Die Liste enthält ARD, ZDF, RTL, ProSieben, Sat.1 und VOX, dazu Nachrichten, Sport, Kinder, Dokumentationen und Musik. Die vollständige Übersicht steht unter [Deutsche Sender IPTV](/deutsche-sender-iptv/)." />
+        <SectionHead title="IPTV Germany: deutsche Sender nach Kategorien" intro="Die Liste enthält ARD, ZDF, RTL, ProSieben, Sat.1 und VOX, dazu Nachrichten, Sport, Kinder, Dokumentationen und Musik. Die vollständige Übersicht steht unter [Deutsche Sender IPTV](/deutsche-sender-iptv/)." />
         <Cards cols={3} items={[
-          { title: 'Vollprogramme', body: 'Die großen deutschen Sender für den Fernsehabend, zusammen in einer Gruppe.' },
+          { title: 'Vollprogramme für den Fernsehabend', body: 'Die großen deutschen Sender für den Fernsehabend, zusammen in einer Gruppe.' },
           { title: 'Nachrichten und Dokumentationen', body: 'Für den Überblick am Morgen und für ruhige Abende.' },
           { title: 'Sport und Kinder', body: 'Eigene Gruppen, damit Sie in der App nicht suchen müssen.', href: '/deutsche-sender-iptv/', linkText: 'Senderübersicht öffnen' },
         ]} />
+        <Logos items={['das-erste-senderlogo', 'zdf-senderlogo', 'rtl-senderlogo', 'vox-senderlogo', 'kabel-eins-senderlogo', 'super-rtl-senderlogo', 'kika-senderlogo', 'dreisat-senderlogo', 'orf-eins-senderlogo']} label="Logos deutscher Sender" />
+        <Posters items={posters.map((p) => p.name)} />
       </Section>
 
       <Section alt id="test">
@@ -70,6 +74,7 @@ export default function Home() {
           <li><strong>Zugangsdaten erhalten</strong><span>Wir antworten auf Deutsch mit Benutzername, Passwort und Server-Adresse.</span></li>
           <li><strong>Einrichten und prüfen</strong><span>{rich('Mit der Anleitung für Ihr Gerät. Die Prüfliste steht unter [Test kostenlos: so prüfen Sie den IPTV-Zugang](/iptv-test-kostenlos/).')}</span></li>
         </ol>
+        <Figs items={[{ name: 'iptv-testzugang-schritte-fernseher', caption: 'Vom Test bis zum Bild in drei Schritten.' }, { name: 'iptv-4k-senderkacheln-uhd-oberflaeche', caption: 'Die Senderliste als Kacheln, hier in Ultra HD.' }]} />
       </Section>
 
       <Section id="ausland">
@@ -77,7 +82,12 @@ export default function Home() {
         <p className="gv-prose gv-narrow">{rich('Bringen Sie einen Fire TV Stick mit Fire OS oder eine Android Box mit, verbinden Sie sie mit dem Router vor Ort, am besten per Kabel, und laden Sie die Senderliste wie zu Hause. Wie viel Bandbreite Sie dafür brauchen, steht im Beitrag [Bandbreite für IPTV in 4K](/blog/iptv-bandbreite-4k/).')}</p>
       </Section>
 
-      <Section alt id="fragen">
+      <Section alt id="mehr">
+        <SectionHead title="Mehr zu IPTV Germany: Anbieter, Abo, Apps und Länder" intro="Diese Seiten beantworten die Fragen, die vor einem Abo am häufigsten kommen." />
+        <Cards cols={3} items={['anbieter', 'kaufen', 'abo', 'app', 'box', 'vier', 'm3u', 'at', 'ch'].map((k) => ({ title: topicLinks[k].title, body: topicLinks[k].body, href: topicLinks[k].href, linkText: topicLinks[k].anchor }))} />
+      </Section>
+
+      <Section id="fragen">
         <SectionHead title="Häufige Fragen" intro="Weitere Antworten stehen unter [IPTV Fragen und Antworten](/faq/)." />
         <Faq items={homeFaq} />
       </Section>

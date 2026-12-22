@@ -223,3 +223,20 @@ p { margin: 0 0 1em; }
 }
 .gv-pick:not([open]) > :not(summary) { display: none; }
 .gv-faq-item:not([open]) > :not(summary) { display: none; }
+
+/* Upgrade 22.12.2026: kleine Produktfotos, Senderlogos, Plakatstreifen, Bildreihen */
+.gv-figure img[width="400"] { max-width: 400px; margin-inline: auto; }
+.gv-figs { display: grid; gap: 16px; margin: 0 0 1.6em; }
+.gv-figs .gv-figure { margin: 0; }
+@media (min-width: 700px) { .gv-figs--2 { grid-template-columns: repeat(2, 1fr); } .gv-figs--3 { grid-template-columns: repeat(3, 1fr); } }
+.gv-logos { list-style: none; margin: 0 0 1.6em; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+.gv-logos li { background: #f3f1ec; border-radius: 10px; padding: 4px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); }
+.gv-logos img { width: 110px; height: auto; border-radius: 6px; }
+.gv-marquee { overflow: hidden; margin: 0 0 1.6em; border-radius: var(--radius); background: var(--bg-alt); border: 1px solid var(--line); padding: 14px 0; }
+.gv-marquee-track { display: flex; gap: 14px; width: max-content; animation: gv-marquee 70s linear infinite; }
+.gv-marquee:hover .gv-marquee-track { animation-play-state: paused; }
+.gv-marquee-track img { width: 112px; height: 168px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); flex: none; }
+@keyframes gv-marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .gv-marquee { overflow-x: auto; } .gv-marquee-track { animation: none; } }
+.gv-prose h3 { margin-top: 1.4em; }
+.gv-code { background: #0e0e11; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; font-size: .9rem; line-height: 1.5; margin: 0 0 1.4em; }

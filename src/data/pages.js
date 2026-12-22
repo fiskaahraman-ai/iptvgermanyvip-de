@@ -1,6 +1,8 @@
 // Inhaltsseiten (Route /[slug]/). Jede Seite verweist auf Einträge in meta.js.
 import { terms } from '@/config/site';
 import { lowestMonthly } from '@/lib/plans';
+import { morePages } from './pages2.js';
+import { posters } from './images.js';
 
 const C = (label, href) => ({ label, href });
 const home = C('Startseite', '/');
@@ -19,7 +21,7 @@ export const faqItems = [
   { q: 'Gibt es Hilfe auf Deutsch?', a: 'Ja. Der Support antwortet auf Deutsch über WhatsApp, rund um die Uhr. Auch die Anleitungen sind auf Deutsch geschrieben.' },
 ];
 
-export const pages = {
+const basePages = {
   'iptv-test-kostenlos': {
     meta: 'test',
     crumbs: [home, C('Kostenlos testen', '/iptv-test-kostenlos/')],
@@ -65,15 +67,16 @@ export const pages = {
     lead: 'Wer deutsche Sender IPTV nutzen möchte, findet in der Liste die großen Vollprogramme wie ARD, ZDF, RTL, ProSieben, Sat.1 und VOX, dazu Nachrichten, Sport, Kinder, Dokumentationen und Musik. Insgesamt umfasst der Zugang 40.000+ Live-Sender weltweit und 200.000+ Filme und Serien.',
     sections: [
       { blocks: [
+        { t: 'img', name: 'deutsche-sender-iptv-senderliste-kacheln', caption: 'Die Senderliste ist nach Gruppen geordnet.' },
         { t: 'p', x: 'Die Suchanfrage „deutsche Sender IPTV“ meint meist zwei Dinge: die großen Vollprogramme und die Fachkanäle. Beides steht in der Liste nach Kategorien geordnet.' },
         { t: 'h2', x: 'Die Kategorien im Überblick' },
         { t: 'cards', cols: 3, items: [
-          { title: 'Vollprogramme', body: 'ARD, ZDF, RTL, ProSieben, Sat.1 und VOX als Einstieg in den Fernsehabend.' },
-          { title: 'Nachrichten', body: 'Nachrichtenkanäle für den Überblick am Morgen und am Abend.' },
-          { title: 'Sport', body: 'Sportkanäle, im Zugang gruppiert. Welche Wettbewerbe darin laufen, zeigt die Liste im [Test](/iptv-test-kostenlos/).' },
-          { title: 'Kinder', body: 'Kinderprogramme in einer eigenen Gruppe, damit sie in der App schnell zu finden sind.' },
-          { title: 'Dokumentation', body: 'Dokumentationen und Wissenskanäle für den späten Abend.' },
-          { title: 'Musik und Regionales', body: 'Musikkanäle und regionale Programme, nach Gruppen sortiert.' },
+          { title: 'Vollprogramme für den Fernsehabend', body: 'ARD, ZDF, RTL, ProSieben, Sat.1 und VOX als Einstieg. Mehr dazu bei [ARD ZDF IPTV](/ard-zdf-iptv/), [RTL Sender IPTV](/rtl-sender-iptv/) und [ProSieben IPTV](/prosieben-iptv/).' },
+          { title: 'Nachrichten rund um die Uhr', body: 'Nachrichtenkanäle für den Überblick am Morgen und am Abend, siehe [Nachrichtensender IPTV](/nachrichtensender-iptv/).' },
+          { title: 'Sportkanäle in eigener Gruppe', body: 'Sportkanäle, im Zugang gruppiert. Welche Wettbewerbe darin laufen, zeigt die Liste im [Test](/iptv-test-kostenlos/).' },
+          { title: 'Kinderprogramm in eigener Gruppe', body: 'Kinderkanäle liegen in einer Gruppe, siehe [Kinder Sender IPTV erklärt](/kinder-sender-iptv/).' },
+          { title: 'Dokumentationen und Wissen', body: 'Dokumentationen und Wissenskanäle für den späten Abend.' },
+          { title: 'Musik und regionale Programme', body: 'Musikkanäle und regionale Programme, nach Gruppen sortiert.' },
         ] },
         { t: 'note', x: 'Die Senderliste kann sich ändern. Maßgeblich ist, was Sie im Test oder in Ihrer App sehen. Wir versprechen keine einzelnen Sender, die nicht in Ihrer Liste stehen.' },
       ] },
@@ -228,4 +231,42 @@ export const pages = {
     cta: { title: 'Direkt schreiben', text: 'Eine Nachricht genügt. Wir antworten auf Deutsch.', waText: 'Guten Tag, ich habe eine Frage zu IPTV Germany VIP: ', waLabel: 'WhatsApp öffnen' },
   },
 };
+// Upgrade 22. Dezember 2026: Bilder und Weiterlesen-Karten für bestehende Seiten
+const addSections = (slug, ...secs) => basePages[slug].sections.push(...secs);
+const posterNames = posters.map((p) => p.name);
+addSections('deutsche-sender-iptv',
+  { blocks: [
+    { t: 'h2', x: 'Senderlogos der großen deutschen Gruppen' },
+    { t: 'p', x: 'Die Logos zeigen Beispiele aus den Gruppen der Liste. Welche Sender Ihr Zugang genau enthält, sehen Sie im Test.' },
+    { t: 'logos', items: ['das-erste-senderlogo', 'zdf-senderlogo', 'rtl-senderlogo', 'vox-senderlogo', 'kabel-eins-senderlogo', 'super-rtl-senderlogo', 'kika-senderlogo', 'dreisat-senderlogo', 'orf-eins-senderlogo'], label: 'Logos deutscher Sender' },
+  ] },
+  { alt: true, blocks: [
+    { t: 'h2', x: 'Filme und Serien neben dem Live-Programm' },
+    { t: 'p', x: 'Neben den Sendern enthält die Mediathek-Ansicht Filme und Serien. Die Plakate sind Beispiele, die Auswahl wechselt.' },
+    { t: 'posters', items: posterNames },
+  ] },
+  { narrow: true, blocks: [
+    { t: 'h2', x: 'Sendergruppen einzeln ansehen' },
+    { t: 'related', keys: ['ardzdf', 'rtl', 'pro7', 'news', 'kinder', 'at'] },
+  ] },
+);
+addSections('iptv-test-kostenlos',
+  { narrow: true, blocks: [
+    { t: 'h2', x: 'Vor dem Test: Anbieter, Gerät und Abo einschätzen' },
+    { t: 'related', keys: ['anbieter', 'kaufen', 'bestapp'] },
+  ] },
+);
+addSections('iptv-geraete-kompatibel',
+  { narrow: true, blocks: [
+    { t: 'h2', x: 'Geräte, Boxen und Apps im Detail' },
+    { t: 'related', keys: ['box', 'app', 'handy', 'mag', 'formuler', 'm3u'] },
+  ] },
+);
+addSections('deutsches-fernsehen-im-ausland',
+  { narrow: true, blocks: [
+    { t: 'h2', x: 'Deutsche Sender im Ausland: Länder und Technik' },
+    { t: 'related', keys: ['at', 'ch', 'vpn'] },
+  ] },
+);
+export const pages = { ...basePages, ...morePages };
 export const slugs = Object.keys(pages);

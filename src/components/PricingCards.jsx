@@ -25,7 +25,7 @@ export default function PricingCards({ idPrefix = 'tarife', defaultScreens = 1, 
         {activePlans.map((p) => (
           <article key={p.id} className={`gv-plan${p.recommended ? ' gv-rec' : ''}`}>
             <div className="gv-plan-head">
-              <h3>{planName(p.months)}</h3>
+              <h3>IPTV Abo für {planName(p.months)}</h3>
               {p.recommended && <span className="gv-badge">Niedrigster Monatspreis</span>}
             </div>
             {screenOptions.map((screens) => {

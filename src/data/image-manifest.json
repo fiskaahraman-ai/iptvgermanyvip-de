@@ -63,6 +63,670 @@
   "width": 760,
   "height": 428
  },
+ "samsung-neo-qled-fernseher-iptv-einrichten": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 225
+ },
+ "lg-oled-fernseher-webos-iptv-einrichten": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 225
+ },
+ "apple-tv-4k-box-iptv-einrichten": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 225
+ },
+ "mag-box-set-top-box-iptv-einrichten": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 225
+ },
+ "laptop-windows-iptv-pc-einrichten": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 225
+ },
+ "iphone-15-iptv-handy-einrichten": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 225
+ },
+ "ipad-pro-iptv-tablet-app": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 225
+ },
+ "google-tv-chromecast-iptv-android-tv": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "formuler-box-wohnzimmer-iptv-einrichten": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-box-set-top-box-fernbedienung": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-box-hdmi-anschluss-regal": {
+  "widths": [
+   480
+  ],
+  "width": 480,
+  "height": 270
+ },
+ "iptv-app-startbildschirm-player-auswahl": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-app-bedienung-auf-dem-handy": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-smarters-pro-ipad-iphone-app": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "tivimate-einrichten-google-tv-stick-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "ibo-player-einrichten-lg-samsung-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "smart-iptv-einrichten-smart-tv-wohnzimmer": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-anbieter-deutschland-vergleich-sofa": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-anbieter-checkliste-haken": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-abo-fernsehabend-sofa-laufzeit": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-kaufen-vorbereitung-wohnzimmer": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-4k-ultra-hd-fernseher-bild": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-4k-senderkacheln-uhd-oberflaeche": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "m3u-liste-deutsch-aufbau-wiedergabeliste": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "deutsche-sender-iptv-senderliste-kacheln": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "ard-zdf-iptv-fernsehabend-vollprogramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "rtl-sender-iptv-senderkacheln-sofa": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "prosieben-iptv-abendprogramm-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "nachrichtensender-iptv-morgen-wohnzimmer": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "kinder-sender-iptv-familie-sofa": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-oesterreich-deutsche-sender-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-schweiz-fernsehen-wohnzimmer-abend": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-epg-tv-programm-uebersicht-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-vpn-netzwerk-geraete-router-schema": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-vpn-weltkarte-verbindung-ausland": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "beste-iptv-app-vergleich-geraete-tisch": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-epg-fehlerbild-ok-gegen-fehler": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-fire-tv-stick-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-samsung-tv-app-suchen-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-samsung-tv-zugangsdaten-eintragen-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-lg-tv-content-store-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-lg-tv-geraete-id-und-playlist-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-android-tv-play-store-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-android-tv-anmeldung-xtream-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-apple-tv-app-store-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-apple-tv-zugang-hinzufuegen-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-mag-box-portal-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-mag-box-portal-adresse-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-formuler-mytvonline-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-formuler-xtream-oder-m3u-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-handy-play-store-app-store-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-handy-app-anmeldung-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-pc-vlc-netzwerkstream-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-pc-player-auswahl-windows-mac-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-smarters-pro-anmeldung-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-smarters-pro-plattformen-ueberblick-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-tivimate-playlist-hinzufuegen-menuepfad-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-tivimate-kostenlos-gegen-premium-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-ibo-player-geraete-id-und-key-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-ibo-player-store-und-aktivierung-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-smart-iptv-mac-adresse-ablauf-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-smart-iptv-versionen-samsung-lg-android-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-kaufen-ablauf-test-bis-zugang-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-abo-monatspreis-vergleich-balken-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-4k-bandbreite-balken-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-box-anschluss-router-hdmi-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "m3u-adresse-in-der-app-eintragen-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-anbieter-kriterien-pruefschema-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-epg-quellen-zeitleiste-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-vpn-tunnel-geschwindigkeit-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "beste-iptv-app-auswahl-kriterien-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "ard-zdf-aenderung-jahreswechsel-zeitstrahl-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-oesterreich-orf-sender-schema-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-schweiz-srf-rts-rsi-sender-diagramm": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "das-erste-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "zdf-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "dreisat-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "kika-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "rtl-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "vox-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "super-rtl-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "kabel-eins-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "orf-eins-senderlogo": {
+  "width": 220,
+  "height": 84
+ },
+ "filmplakat-michael": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-project-hail-mary": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-toy-story-5": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-the-odyssey": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-spider-man-brand-new-day": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-minions-und-monsters": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-super-mario-galaxy-movie": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-scream-vi": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-kraven-the-hunter": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-madame-web": {
+  "width": 140,
+  "height": 210
+ },
+ "filmplakat-the-equalizer-3": {
+  "width": 140,
+  "height": 210
+ },
  "bildschirm-fernseher-zugangsdaten": {
   "width": 560,
   "height": 287

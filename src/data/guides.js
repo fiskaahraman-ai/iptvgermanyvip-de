@@ -1,7 +1,10 @@
 // Einrichtungsanleitungen. Menünamen wie auf dem Gerät, ein Schritt = eine Handlung. Fakten: research-notes/iptvgermanyvip-de.md
-export const guides = [
+import { moreGuides } from './guides2.js';
+
+const baseGuides = [
   {
-    key: 'fire-tv-stick',
+    key: 'fire-tv-stick', group: 'device', pick: true,
+    gallery: [{ name: 'iptv-fire-tv-stick-menuepfad-diagramm', caption: 'Der Weg zu den Entwickleroptionen im Überblick.' }, { name: 'iptv-testzugang-schritte-fernseher', caption: 'Stick, Fernseher und Fernbedienung: mehr braucht der Start nicht.' }],
     device: 'Fire TV Stick',
     pickHint: 'Amazon Fire TV Stick mit Fire OS', anchor: 'IPTV auf dem Fire TV Stick einrichten', kw: 'IPTV Fire TV Stick einrichten',
     published: '2026-12-21', updated: '2026-12-21',
@@ -41,7 +44,8 @@ export const guides = [
     },
   },
   {
-    key: 'smart-tv',
+    key: 'smart-tv', group: 'device', pick: true,
+    gallery: [{ name: 'iptv-samsung-tv-app-suchen-menuepfad-diagramm', caption: 'Beispiel Samsung: Der Weg zum App-Store.' }, { name: 'iptv-lg-tv-content-store-menuepfad-diagramm', caption: 'Beispiel LG: Der Weg zum Content Store.' }],
     device: 'Smart TV',
     pickHint: 'Samsung, LG und Android TV', anchor: 'IPTV am Smart TV einrichten', kw: 'IPTV Smart TV einrichten',
     published: '2026-12-21', updated: '2026-12-21',
@@ -79,7 +83,8 @@ export const guides = [
     },
   },
   {
-    key: 'android-box',
+    key: 'android-box', group: 'device', pick: true,
+    gallery: [{ name: 'iptv-box-anschluss-router-hdmi-diagramm', caption: 'So hängt die Box an Router und Fernseher.' }, { name: 'iptv-box-hdmi-anschluss-regal', caption: 'Die Box passt neben den Fernseher ins Regal.' }],
     device: 'Android Box',
     pickHint: 'TV-Box mit Android TV', anchor: 'IPTV auf der Android Box einrichten', kw: 'IPTV Android Box einrichten',
     published: '2026-12-21', updated: '2026-12-21',
@@ -118,4 +123,8 @@ export const guides = [
   },
 ];
 
+export const guides = [...baseGuides, ...moreGuides];
 export const guideByKey = (key) => guides.find((g) => g.key === key);
+export const guidePath = (g) => (g.group === 'app' ? `/iptv-app/${g.key}-einrichten/` : `/iptv-einrichten/iptv-${g.key}/`);
+export const deviceGuides = guides.filter((g) => g.group !== 'app');
+export const appGuides = guides.filter((g) => g.group === 'app');

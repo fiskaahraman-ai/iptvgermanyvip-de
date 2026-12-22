@@ -17,7 +17,7 @@ export default function ContentPage({ page }) {
       <JsonLd data={data} />
       <PageHead crumbs={page.crumbs} h1={page.h1} lead={page.lead} updated={m.updated} />
       {page.sections.map((s, i) => (
-        <Section key={i} alt={s.alt} narrow={s.narrow}><Blocks blocks={s.blocks} /></Section>
+        <Section key={i} alt={s.alt} narrow={s.narrow}><Blocks blocks={s.blocks} eagerFirst={i === 0} /></Section>
       ))}
       {page.cta && <CtaBand {...page.cta} />}
     </>

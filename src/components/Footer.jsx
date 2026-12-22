@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="gv-wrap gv-footer-grid">
         <div className="gv-footer-brand">
           <Link href="/" className="gv-logo-link" aria-label="IPTV Germany VIP, zur Startseite"><Logo /></Link>
-          <p>IPTV mit deutschen Sendern, Anleitungen für jedes Gerät und Hilfe auf Deutsch per WhatsApp.</p>
+          <p>IPTV Germany VIP: IPTV mit deutschen Sendern, Anleitungen für jedes Gerät und Hilfe auf Deutsch per WhatsApp.</p>
         </div>
         <nav aria-label="Themen" className="gv-footer-col">
           <p className="gv-footer-title">Themen</p>

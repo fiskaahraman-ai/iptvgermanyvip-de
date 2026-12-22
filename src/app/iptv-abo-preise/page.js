@@ -1,3 +1,5 @@
+import Img from '@/components/Img';
+import { imageAlt } from '@/data/images';
 import PricingCards from '@/components/PricingCards';
 import JsonLd from '@/components/JsonLd';
 import { PageHead, Section, SectionHead, CtaBand } from '@/components/Shell';
@@ -34,11 +36,14 @@ export default function Preise() {
             <li key={p.id}><strong>{planName(p.months)}</strong> ({perMonth(p.prices[1], p.months)} pro Monat bei einem Gerät): {screenOptions.map((n) => `${n} ${n === 1 ? 'Gerät' : 'Geräte'} ${eur(p.prices[n])}`).join(', ')}.</li>
           ))}
         </ul>
+        <figure className="gv-figure"><Img name="iptv-abo-monatspreis-vergleich-balken-diagramm" alt="Balkendiagramm der IPTV Abo Preise pro Monat bei einem Gerät für 3, 6 und 12 Monate" /><figcaption>Je länger die Laufzeit, desto niedriger der Monatspreis.</figcaption></figure>
         <h2>Was in jedem Tarif enthalten ist</h2>
         <ul className="gv-list">{included.map((t) => <li key={t}>{t}</li>)}</ul>
+        <figure className="gv-figure"><Img name="iptv-abo-fernsehabend-sofa-laufzeit" alt={imageAlt['iptv-abo-fernsehabend-sofa-laufzeit']} /><figcaption>Welche Laufzeit passt, hängt davon ab, wie oft Sie schauen.</figcaption></figure>
         <h2>Bestellung, Widerruf und Rückerstattung</h2>
         <p>{rich('Sie bestellen über WhatsApp: Der Button in der Karte öffnet den Chat mit einer vorbereiteten Nachricht. ')}{terms.consent}</p>
         <p>{rich(`${terms.refund} Der Ablauf steht in den [AGB](/agb/), das gesetzliche Widerrufsrecht erklärt die [Widerrufsbelehrung](/widerruf/).`)}</p>
+        <figure className="gv-figure"><Img name="iptv-testzugang-schritte-fernseher" alt={imageAlt["iptv-testzugang-schritte-fernseher"]} /><figcaption>Erst den Test prüfen, dann die Laufzeit wählen.</figcaption></figure>
         <h2>Erst prüfen, dann zahlen</h2>
         <p>{rich('So passen die IPTV Abo Preise zu dem, was Sie wirklich nutzen. Sie sind unsicher, ob Ihr Gerät und Ihr Anschluss passen? Fragen Sie den [kostenlosen Test](/iptv-test-kostenlos/) an, prüfen Sie die [Geräteliste](/iptv-geraete-kompatibel/) und lesen Sie, [wie viel Bandbreite 4K braucht](/blog/iptv-bandbreite-4k/). Für die Einrichtung gibt es die [Anleitungen für alle Geräte](/iptv-einrichten/). Offene Fragen klären die [Fragen zu IPTV, Zahlung und Rückerstattung](/faq/).')}</p>
       </Section>

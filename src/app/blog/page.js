@@ -16,7 +16,7 @@ export default function BlogIndex() {
   return (
     <>
       <JsonLd data={graph(organization(), website(), webpage({ path: m.path, title: m.title, description: m.description, updated: m.updated }), breadcrumb(crumbs))} />
-      <PageHead crumbs={crumbs} h1="IPTV Ratgeber: Hilfe bei Technik, Zugängen und Bildproblemen" lead="Der IPTV Ratgeber sammelt drei ausführliche Artikel: wenn das Bild ruckelt, wenn Sie zwischen M3U und Xtream Codes wählen müssen und wenn Sie wissen wollen, wie viel Bandbreite 4K braucht." updated={m.updated} />
+      <PageHead crumbs={crumbs} h1="IPTV Ratgeber: Hilfe bei Technik, Zugängen und Bildproblemen" lead="Der IPTV Ratgeber sammelt sechs ausführliche Artikel: wenn das Bild ruckelt, wenn Sie zwischen M3U und Xtream Codes wählen müssen wenn Sie wissen wollen, wie viel Bandbreite 4K braucht, und zu TV-Programm, VPN und der Wahl der App." updated={m.updated} />
       <Section>
         <div className="gv-postlist">
           {posts.map((p) => (

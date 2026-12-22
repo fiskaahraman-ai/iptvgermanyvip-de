@@ -78,3 +78,51 @@
   - Intro style: what the reader gets in one sentence, then the first step.
 - **Title pattern (MARKETING-DNA §6):** "<K>: <device or step hook>" without the brand on inner pages; home "<K>: <hook>" + the brand once at the end after " | " if it fits in 60 characters. Meta opens "IPTV Germany VIP: …" with the keyword once, a benefit and a call to action.
 - **Title brand:** optional. Run qa-check with `--title-brand-optional`.
+
+## Deployment: Vercel by CLI file upload (owner, Dec 22 2026)
+- **How it was deployed:** with the Vercel token by file upload, NOT through the Git integration. The Vercel GitHub login connection was missing ("add a Login Connection to your GitHub account first").
+- **The Vercel project has no Git link.** A push to GitHub does NOT deploy. The code stays on GitHub as usual.
+- **Every future update:**
+  1. Rebuild and pass all gates.
+  2. Commit and push to GitHub.
+  3. Deploy from the pipeline folder: `node scripts/vercel-deploy.mjs <folder> --files --redeploy` (uploads out/ as a new production deployment; domains and DNS stay as set).
+- **Until when:** keep doing this until the owner reconnects GitHub in Vercel and the project is linked to its repo.
+
+## Upgrade (owner, Dec 22 2026), more pages and visual rhythm
+- **Brand keyword:** iptv germany
+- Blog post count (owner exception, 2026-12-22): 6
+- **Owner named this site:** work on it in place (finished-sites/iptvgermanyvip-de). Keep its .git folder, keep its live slugs (no URL of the live site may disappear without a reason), keep design, palette, fonts, prefix gv-, logo and prices.
+- **Home:** focus stays "iptv deutschland". Add "iptv germany" as the main secondary, in natural German:
+  - in the title or meta;
+  - in one H2;
+  - in the first 100 words;
+  - in the hero image alt;
+  - in the footer brand line.
+- **Keywords:** research and map new pages, one focus keyword each, in keyword-map.md:
+  - core: iptv anbieter deutschland, iptv abo, iptv kaufen, iptv test kostenlos (exists), iptv deutsche sender (exists as deutsche sender iptv);
+  - devices and apps: iptv für fire tv stick (exists), iptv smart tv, iptv app, iptv box;
+  - formats and quality: m3u liste deutsch, iptv 4k;
+  - regions: iptv für deutsche im ausland (exists), iptv österreich, iptv schweiz.
+  - "iptv germany" belongs to the home page only (no cannibalisation).
+  - Never strafe / illegal / legal / Bundesliga / Sky / DAZN.
+- **Target: 35+ indexable pages** (now 17):
+  - **Device guides:** Fire TV Stick (exists), Samsung, LG, Android TV, Android Box (exists), Apple TV, MAG, Formuler, iPhone/Android (Handy), PC/Mac; /iptv-smart-tv/ becomes the Smart TV overview.
+  - **App guides:** IPTV Smarters, TiviMate, IBO Player, Smart IPTV, with an /iptv-app/ hub comparing them.
+  - **Channel pages by group:** ARD/ZDF and the public channels, RTL group, ProSiebenSat.1 group, news and documentaries, kids (the hub exists).
+  - **DACH:** Austria, Switzerland.
+  - **Commercial:** iptv anbieter deutschland, iptv kaufen / iptv abo, iptv 4k, m3u liste deutsch, iptv box.
+  - **Blog:** 6 posts: ruckeln (exists), EPG, Bandbreite (exists), M3U vs Xtream (exists), VPN, beste IPTV-App 2027. The VPN post is about speed, privacy and access abroad only, never hiding anything.
+  - **Content:** every page unique and researched (research-notes), information gain named. No thin pages, no padding.
+- **Visual rhythm (Owner's rule 12):**
+  - Break text walls into cards, tables, step lists, accordions and comparison grids. No text block over ~150 words without a visual break.
+  - At least 1 relevant image per ~300 words; every device or app guide at least 3 images.
+  - **Library images:**
+    - movie/series posters (owner OK on this site; never from images\posters\_risky): one small posters marquee strip on home or the channel hub;
+    - a channel logo grid (official logos from clean sources, Wikimedia Commons SVG; plain alts "<Brand> Logo");
+    - device photos;
+    - app screenshots without personal data;
+    - setup step images.
+  - Where no real step screenshot exists, a hand-drawn SVG menu-path diagram (e.g. "Einstellungen > Mein Fire TV") is allowed as a visual break, labelled as a diagram. Never AI. List every missing real-image spot in the final report.
+- **Headings:** plan H3s become "IPTV Abo für 3 Monate" etc.; every H2/H3 descriptive.
+- **Speed and checks:** Lighthouse mobile ≥ 90 and LCP ≤ 2.5 s stay. Posters, logos and images are lazy and small; nothing heavy above the fold except the existing hero.
+- **Deploy:** by CLI (see the Deployment section above). The builder does NOT deploy, push or commit; the main session does.
