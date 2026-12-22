@@ -30,7 +30,7 @@ export default function PricingCards({ idPrefix = 'tarife', defaultScreens = 1, 
             </div>
             {screenOptions.map((screens) => {
               const price = p.prices[screens];
-              const msg = `Guten Tag, ich möchte das ${p.months}-Monats-Abo für ${screens} ${noun(screens)} (${eur(price)}) bestellen. ${terms.consentOrder}`;
+              const msg = `Hallo! Ich möchte das ${p.months}-Monats-Abo für ${screens} ${noun(screens)} (${eur(price)}) bestellen.`;
               return (
                 <div key={screens} className={`gv-var gv-v${screens}`}>
                   <p className="gv-plan-price"><span>{eur(price)}</span> gesamt</p>

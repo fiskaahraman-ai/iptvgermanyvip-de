@@ -57,7 +57,7 @@ const basePages = {
         { t: 'p', x: 'Schreiben Sie uns Ihr Gerät, wir melden uns auf Deutsch. Einen IPTV Test kostenlos anzufragen verpflichtet Sie zu nichts: Mit Ihrer Testanfrage gehen Sie keine Bestellung ein, und es entsteht kein Vertrag über ein Abo.' },
       ] },
     ],
-    cta: { title: 'Testzugang anfragen', text: 'Eine kurze Nachricht mit Ihrem Gerät genügt.', waText: 'Guten Tag, ich möchte IPTV Germany VIP kostenlos testen. Mein Gerät ist: ', waLabel: 'Test auf WhatsApp anfragen', href: '/iptv-einrichten/', hrefLabel: 'Anleitungen ansehen' },
+    cta: { title: 'Testzugang anfragen', text: 'Eine kurze Nachricht mit Ihrem Gerät genügt.', waText: 'Hallo! Ich möchte IPTV Germany VIP kostenlos testen.', waLabel: 'Test auf WhatsApp anfragen', href: '/iptv-einrichten/', hrefLabel: 'Anleitungen ansehen' },
   },
 
   'deutsche-sender-iptv': {
@@ -96,7 +96,7 @@ const basePages = {
         { t: 'p', x: 'So prüfen Sie deutsche Sender IPTV selbst: [Testzugang anfragen](/iptv-test-kostenlos/), Ihre Lieblingssender öffnen und das TV-Programm ansehen. Die Tarife stehen bei den [Laufzeiten und Preisen des IPTV-Abos](/iptv-abo-preise/). Wer Sender im Urlaub oder Ausland sehen will, liest [Deutsches Fernsehen im Ausland](/deutsches-fernsehen-im-ausland/); offene Fragen beantwortet der [Kontakt](/kontakt/).' },
       ] },
     ],
-    cta: { title: 'Senderliste selbst ansehen', text: 'Mit dem Testzugang sehen Sie die Liste auf Ihrem Gerät.', waText: 'Guten Tag, ich möchte IPTV Germany VIP kostenlos testen und die deutschen Sender prüfen. Mein Gerät ist: ', waLabel: 'Test anfragen' },
+    cta: { title: 'Senderliste selbst ansehen', text: 'Mit dem Testzugang sehen Sie die Liste auf Ihrem Gerät.', waText: 'Hallo! Ich möchte IPTV Germany VIP kostenlos testen.', waLabel: 'Test anfragen' },
   },
 
   'iptv-geraete-kompatibel': {
@@ -162,7 +162,7 @@ const basePages = {
         { t: 'p', x: 'Wenn Sie deutsches Fernsehen im Ausland dauerhaft nutzen möchten, fragen Sie zuerst den [kostenlosen Test](/iptv-test-kostenlos/) an und prüfen Sie ihn am Ort, an dem Sie schauen. Zurück zur Startseite: [Deutschland: IPTV für jedes Gerät](/). Die Tarife stehen bei den [Laufzeiten und Preisen des IPTV-Abos](/iptv-abo-preise/).' },
       ] },
     ],
-    cta: { title: 'Vor Ort testen', text: 'Fragen Sie den Test an und prüfen Sie ihn dort, wo Sie schauen.', waText: 'Guten Tag, ich möchte IPTV Germany VIP im Ausland testen. Mein Land und mein Gerät sind: ', waLabel: 'Test anfragen' },
+    cta: { title: 'Vor Ort testen', text: 'Fragen Sie den Test an und prüfen Sie ihn dort, wo Sie schauen.', waText: 'Hallo! Ich möchte IPTV Germany VIP im Ausland kostenlos testen.', waLabel: 'Test anfragen' },
   },
 
   faq: {

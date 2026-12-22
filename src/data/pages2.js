@@ -6,7 +6,7 @@ const C = (label, href) => ({ label, href });
 const home = C('Startseite', '/');
 const priceRows = activePlans.map((p) => [`${p.months} Monate`, ...screenOptions.map((n) => `${eur(p.prices[n])} gesamt`)]);
 const consent = { t: 'note', x: `${terms.consent} ${terms.refund}` };
-const testCta = (extra = '') => ({ title: 'Erst testen, dann entscheiden', text: `Schreiben Sie uns Ihr Gerät, wir schicken den Testzugang.${extra}`, waText: 'Guten Tag, ich möchte IPTV Germany VIP kostenlos testen. Mein Gerät ist: ', waLabel: 'Test auf WhatsApp anfragen' });
+const testCta = (extra = '') => ({ title: 'Erst testen, dann entscheiden', text: `Schreiben Sie uns Ihr Gerät, wir schicken den Testzugang.${extra}`, waText: 'Hallo! Ich möchte IPTV Germany VIP kostenlos testen.', waLabel: 'Test auf WhatsApp anfragen' });
 
 export const morePages = {
   // ---------- Kaufen und Abo ----------

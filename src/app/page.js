@@ -92,7 +92,7 @@ export default function Home() {
         <Faq items={homeFaq} />
       </Section>
 
-      <CtaBand title="Erst testen, dann entscheiden" text="Schreiben Sie uns Ihr Gerät, wir schicken Ihnen den Testzugang für IPTV Deutschland. Dazu passt der Weg zum [IPTV Ratgeber](/blog/) mit Hilfe bei Ruckeln, Zugangsarten und Bandbreite." waText="Guten Tag, ich möchte IPTV Germany VIP kostenlos testen. Mein Gerät ist: " waLabel="Test auf WhatsApp anfragen" href="/iptv-einrichten/" hrefLabel="IPTV einrichten" />
+      <CtaBand title="Erst testen, dann entscheiden" text="Schreiben Sie uns Ihr Gerät, wir schicken Ihnen den Testzugang für IPTV Deutschland. Dazu passt der Weg zum [IPTV Ratgeber](/blog/) mit Hilfe bei Ruckeln, Zugangsarten und Bandbreite." waText="Hallo! Ich möchte IPTV Germany VIP kostenlos testen." waLabel="Test auf WhatsApp anfragen" href="/iptv-einrichten/" hrefLabel="IPTV einrichten" />
     </>
   );
 }

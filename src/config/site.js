@@ -19,7 +19,7 @@ export const site = {
 export const waLink = (text) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 
 export const wa = {
-  trial: 'Guten Tag, ich möchte IPTV Germany VIP kostenlos testen. Mein Gerät ist: ',
+  trial: 'Hallo! Ich möchte IPTV Germany VIP kostenlos testen.',
   help: 'Guten Tag, ich brauche Hilfe bei der Einrichtung. Mein Gerät ist: ',
   general: 'Guten Tag, ich habe eine Frage zu IPTV Germany VIP: ',
   refund: 'Guten Tag, ich möchte die 5-Tage-Rückerstattung wegen eines ungelösten technischen Problems nutzen. Mein Problem: ',
@@ -55,6 +55,5 @@ export const nav = {
 // Einheitliche Formulierungen für Bestellung, Widerruf und Rückerstattung (gleiche Worte auf Preisseite, AGB, Widerruf, FAQ).
 export const terms = {
   consent: 'Mit Ihrer Bestellung verlangen Sie ausdrücklich, dass wir sofort mit der Leistung beginnen, und bestätigen, dass Ihr Widerrufsrecht damit mit Beginn der Leistung erlischt.',
-  consentOrder: 'Ich verlange ausdrücklich, dass Sie sofort mit der Leistung beginnen, und bestätige, dass mein Widerrufsrecht damit mit Beginn der Leistung erlischt.',
   refund: 'Unabhängig vom gesetzlichen Widerrufsrecht erstatten wir den Betrag innerhalb von 5 Tagen nach Kauf, wenn ein technisches Problem trotz Hilfe nicht gelöst wird.',
 };

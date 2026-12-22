@@ -111,7 +111,7 @@ export const legalPages = {
         'Sie haben bestätigt, dass Sie wissen, dass Sie dadurch Ihr Widerrufsrecht mit Beginn der Leistung verlieren.',
         'Wir haben Ihnen den Vertrag mit dieser Zustimmung auf einem dauerhaften Datenträger bestätigt, zum Beispiel per WhatsApp oder E-Mail nach der Bestellung.',
       ] },
-      { t: 'p', x: `Sie geben Zustimmung und Bestätigung mit dem Absenden der Bestell-Nachricht ab. Sie lautet: „${terms.consentOrder}“ Neben jedem Bestell-Button steht dazu der Hinweis: ${terms.consent}` },
+      { t: 'p', x: `Sie geben Zustimmung und Bestätigung ab, wenn Sie nach diesem Hinweis Ihre Bestellung absenden. Er steht neben jedem Bestell-Button: ${terms.consent}` },
       { t: 'h2', x: 'Unsere Rückerstattung innerhalb von 5 Tagen' },
       { t: 'p', x: `${terms.refund} Diese Zusage gilt zusätzlich und unabhängig vom gesetzlichen Widerrufsrecht. Sie ersetzt es nicht und schränkt es nicht ein. Die Bedingungen stehen in Punkt 8 der [AGB](/agb/).` },
       { t: 'h2', x: 'Muster-Widerrufsformular' },
