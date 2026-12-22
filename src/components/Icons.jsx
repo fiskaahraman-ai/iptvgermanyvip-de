@@ -1,0 +1,10 @@
+const base = { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true, focusable: 'false' };
+export const IconChat = (p) => (<svg {...base} width="22" height="22" {...p}><path d="M21 12a8 8 0 0 1-11.8 7L4 20.5l1.6-4.6A8 8 0 1 1 21 12Z" /></svg>);
+export const IconArrow = (p) => (<svg {...base} width="20" height="20" {...p}><path d="M5 12h14M13 6l6 6-6 6" /></svg>);
+export const IconCheck = (p) => (<svg {...base} width="18" height="18" {...p}><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>);
+export const IconMenu = (p) => (<svg {...base} width="26" height="26" {...p}><path d="M4 7h16M4 12h16M4 17h16" /></svg>);
+export const IconClose = (p) => (<svg {...base} width="26" height="26" {...p}><path d="M6 6l12 12M18 6 6 18" /></svg>);
+export const IconStick = (p) => (<svg {...base} width="30" height="30" {...p}><rect x="3" y="9" width="14" height="6" rx="2" /><path d="M17 11h4v2h-4M7 12h.01" /></svg>);
+export const IconTv = (p) => (<svg {...base} width="30" height="30" {...p}><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>);
+export const IconBox = (p) => (<svg {...base} width="30" height="30" {...p}><rect x="3" y="10" width="18" height="8" rx="2" /><path d="M7 14h2M15 14h2" /></svg>);
+export const IconPhone = (p) => (<svg {...base} width="30" height="30" {...p}><rect x="7" y="3" width="10" height="18" rx="2" /><path d="M11 18h2" /></svg>);

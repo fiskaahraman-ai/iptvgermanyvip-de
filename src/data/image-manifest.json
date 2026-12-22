@@ -1,0 +1,87 @@
+{
+ "fire-tv-stick-iptv-einrichten": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "smart-tv-iptv-einrichten-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "android-box-iptv-einrichten-geraet": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-testzugang-schritte-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-ruckelt-pruefliste-fernseher": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "m3u-playlist-xtream-codes-zugang": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "iptv-bandbreite-ethernet-wlan-vergleich": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "deutsches-fernsehen-ausland-wohnzimmer": {
+  "widths": [
+   480,
+   760
+  ],
+  "width": 760,
+  "height": 428
+ },
+ "bildschirm-fernseher-zugangsdaten": {
+  "width": 560,
+  "height": 287
+ },
+ "bildschirm-tablet-player-start": {
+  "width": 420,
+  "height": 243
+ },
+ "bildschirm-handy-app-kacheln": {
+  "width": 168,
+  "height": 240
+ },
+ "geraete-buehne-iptv-deutschland": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "width": 1280,
+  "height": 620
+ }
+}

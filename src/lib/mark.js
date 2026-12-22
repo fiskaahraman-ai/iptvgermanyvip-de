@@ -1,0 +1,3 @@
+// Eigenes Logo-Zeichen (original gezeichnet): runde Flagge in Anthrazit, Rot und Gold mit einem Play-Dreieck.
+export const markInner = `<path d="M5.17 21A29 29 0 0 1 58.83 21Z" fill="#2B2B33"/><path d="M5.17 21H58.83A29 29 0 0 1 58.83 43H5.17A29 29 0 0 1 5.17 21Z" fill="#D2202F"/><path d="M5.17 43H58.83A29 29 0 0 1 5.17 43Z" fill="#F2C230"/><circle cx="32" cy="32" r="29" fill="none" stroke="#F3F1EC" stroke-width="2"/><path d="M27 21.5 45 32 27 42.5Z" fill="#131316" stroke="#F3F1EC" stroke-width="2" stroke-linejoin="round"/>`;
+export const markSvg = (size = 64) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 64 64">${markInner}</svg>`;
