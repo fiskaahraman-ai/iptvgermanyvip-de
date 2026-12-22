@@ -1,7 +1,7 @@
 import Link from '@/components/Link';
 import { activePlans, screenOptions, eur, perMonth, planName, included } from '@/lib/plans';
 import { waLink, terms } from '@/config/site';
-import { IconCheck, IconChat } from './Icons';
+import { IconCheck } from './Icons';
 
 const noun = (n) => (n === 1 ? 'Gerät' : 'Geräte');
 
@@ -39,7 +39,9 @@ export default function PricingCards({ idPrefix = 'tarife', defaultScreens = 1, 
                     <li><IconCheck />{screens} {noun(screens)} gleichzeitig</li>
                     {(compact ? included.slice(0, 5) : included).map((t) => <li key={t}><IconCheck />{t}</li>)}
                   </ul>
-                  <a className="gv-btn" href={waLink(msg)} target="_blank" rel="noopener noreferrer"><IconChat width={20} height={20} /> {p.months} Monate bestellen</a>
+                  {p.recommended
+                    ? <a className="gv-btn" href={waLink(msg)} target="_blank" rel="noopener noreferrer" aria-label={`Jetzt starten mit dem ${p.months}-Monats-Abo`}>Jetzt starten</a>
+                    : <a className="gv-btn gv-btn--ghost" href={waLink(msg)} target="_blank" rel="noopener noreferrer" aria-label={`Paket wählen: ${p.months}-Monats-Abo`}>Paket wählen</a>}
                 </div>
               );
             })}
