@@ -238,7 +238,7 @@ addSections('deutsche-sender-iptv',
   { blocks: [
     { t: 'h2', x: 'Senderlogos der großen deutschen Gruppen' },
     { t: 'p', x: 'Die Logos zeigen Beispiele aus den Gruppen der Liste. Welche Sender Ihr Zugang genau enthält, sehen Sie im Test.' },
-    { t: 'logos', items: ['das-erste-senderlogo', 'zdf-senderlogo', 'rtl-senderlogo', 'vox-senderlogo', 'kabel-eins-senderlogo', 'super-rtl-senderlogo', 'kika-senderlogo', 'dreisat-senderlogo', 'orf-eins-senderlogo'], label: 'Logos deutscher Sender' },
+    { t: 'logos', items: ['das-erste-senderlogo', 'zdf-senderlogo', 'rtl-senderlogo', 'vox-senderlogo', 'kabel-eins-senderlogo', 'super-rtl-senderlogo', 'kika-senderlogo', 'dreisat-senderlogo', 'orf-eins-senderlogo', 'prosieben-senderlogo', 'n-tv-senderlogo', 'arte-senderlogo'], label: 'Logos deutscher Sender' },
   ] },
   { alt: true, blocks: [
     { t: 'h2', x: 'Filme und Serien neben dem Live-Programm' },

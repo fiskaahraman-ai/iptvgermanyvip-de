@@ -320,7 +320,7 @@ export const morePages = {
       { blocks: [
         { t: 'img', name: 'ard-zdf-iptv-fernsehabend-vollprogramm' },
         { t: 'h2', x: 'ARD ZDF IPTV: Sender im Überblick' },
-        { t: 'logos', items: ['das-erste-senderlogo', 'zdf-senderlogo', 'dreisat-senderlogo', 'kika-senderlogo'], label: 'Logos von Das Erste, ZDF, 3sat und KiKA' },
+        { t: 'logos', items: ['das-erste-senderlogo', 'zdf-senderlogo', 'dreisat-senderlogo', 'kika-senderlogo', 'arte-senderlogo', 'phoenix-senderlogo'], label: 'Logos von Das Erste, ZDF, 3sat, KiKA, arte und phoenix' },
         { t: 'table', caption: 'Öffentliche Sender nach Träger', head: ['Gruppe', 'Sender', 'Träger'], rows: [
           ['Vollprogramm', 'Das Erste, ZDF', 'ARD und ZDF'],
           ['Dritte Programme', 'Etwa WDR, NDR, BR, SWR und MDR', 'Landesrundfunkanstalten der ARD'],
@@ -361,7 +361,7 @@ export const morePages = {
       { blocks: [
         { t: 'img', name: 'rtl-sender-iptv-senderkacheln-sofa' },
         { t: 'h2', x: 'RTL Sender IPTV: alle Free-TV-Sender der Gruppe' },
-        { t: 'logos', items: ['rtl-senderlogo', 'vox-senderlogo', 'super-rtl-senderlogo'], label: 'Logos von RTL, VOX und Super RTL' },
+        { t: 'logos', items: ['rtl-senderlogo', 'vox-senderlogo', 'n-tv-senderlogo', 'super-rtl-senderlogo'], label: 'Logos von RTL, VOX, n-tv und Super RTL' },
         { t: 'table', caption: 'Free-TV-Sender von RTL Deutschland mit Startdatum (Wikipedia, Stand 11. Dezember 2026)', head: ['Sender', 'Start', 'Schwerpunkt'], rows: [
           ['RTL Television', '2. Januar 1984', 'Vollprogramm'],
           ['VOX', '25. Januar 1993', 'Vollprogramm'],
@@ -404,6 +404,7 @@ export const morePages = {
       { blocks: [
         { t: 'img', name: 'prosieben-iptv-abendprogramm-fernseher' },
         { t: 'h2', x: 'ProSieben IPTV: die sieben Free-TV-Sender' },
+        { t: 'logos', items: ['prosieben-senderlogo', 'kabel-eins-senderlogo', 'kabel-eins-doku-senderlogo'], label: 'Logos von ProSieben, kabel eins und kabel eins Doku' },
         { t: 'table', caption: 'Free-TV-Sender der ProSiebenSat.1-Gruppe (Wikipedia, Stand 31. Dezember 2025)', head: ['Sender', 'Schwerpunkt'], rows: [
           ['ProSieben', 'Hauptsender der Gruppe'],
           ['Sat.1', 'Hauptsender der Gruppe'],
@@ -443,6 +444,7 @@ export const morePages = {
       { blocks: [
         { t: 'img', name: 'nachrichtensender-iptv-morgen-wohnzimmer' },
         { t: 'h2', x: 'Nachrichtensender IPTV: wer sendet was' },
+        { t: 'logos', items: ['n-tv-senderlogo', 'phoenix-senderlogo', 'kabel-eins-doku-senderlogo', 'arte-senderlogo'], label: 'Logos von n-tv, phoenix, kabel eins Doku und arte' },
         { t: 'cards', cols: 3, items: [
           { title: 'Nachrichten rund um die Uhr', body: 'n-tv, tagesschau24 (bis Ende 2026) und phoenix für Ereignisse und Debatten.' },
           { title: 'Dokumentationen und Wissen', body: 'kabel eins Doku, 3sat und arte für Wissen, Kultur und Geschichte.' },
@@ -524,7 +526,7 @@ export const morePages = {
       { blocks: [
         { t: 'img', name: 'iptv-oesterreich-deutsche-sender-fernseher' },
         { t: 'h2', x: 'IPTV Österreich: Sender und Mediathek im Überblick' },
-        { t: 'logos', items: ['orf-eins-senderlogo', 'das-erste-senderlogo', 'zdf-senderlogo'], label: 'Logos von ORF 1, Das Erste und ZDF' },
+        { t: 'logos', items: ['orf-eins-senderlogo', 'orf-2-senderlogo', 'das-erste-senderlogo', 'zdf-senderlogo'], label: 'Logos von ORF 1, ORF 2, Das Erste und ZDF' },
         { t: 'table', caption: 'ORF Sender und Mediathek, Stand 22. Dezember 2026', head: ['Angebot', 'Hinweis'], rows: [
           ['ORF 1 und ORF 2', 'Die Vollprogramme des ORF'],
           ['ORF III', 'Kultur und Information'],
@@ -560,6 +562,7 @@ export const morePages = {
       { blocks: [
         { t: 'img', name: 'iptv-schweiz-fernsehen-wohnzimmer-abend' },
         { t: 'h2', x: 'IPTV Schweiz: die Sender der drei Sprachregionen' },
+        { t: 'logos', items: ['srf-1-senderlogo', 'das-erste-senderlogo', 'zdf-senderlogo'], label: 'Logos von SRF 1, Das Erste und ZDF' },
         { t: 'table', caption: 'Sender der SRG SSR nach Sprachregion, Stand 22. Dezember 2026', head: ['Sprache', 'Sender', 'Sender-Typ'], rows: [
           ['Deutsch (SRF)', 'SRF 1, SRF zwei', 'Vollprogramme'],
           ['Deutsch (SRF)', 'SRF info', 'Nachrichtensender'],

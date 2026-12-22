@@ -102,6 +102,13 @@
 | super-rtl-senderlogo.webp | Wikimedia Commons, Datei Super_RTL_Logo_orange_2019.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "Super RTL", nur Name und Logo, keine Verbindung behauptet |
 | kabel-eins-senderlogo.webp | Wikimedia Commons, Datei Kabel_eins_Logo_2015.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "kabel eins", nur Name und Logo, keine Verbindung behauptet |
 | orf-eins-senderlogo.webp | Wikimedia Commons, Datei ORF-1-Logo.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "ORF 1", nur Name und Logo, keine Verbindung behauptet |
+| orf-2-senderlogo.webp | Wikimedia Commons, Datei ORF-2-Logo.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "ORF 2", nur Name und Logo, keine Verbindung behauptet |
+| srf-1-senderlogo.webp | Wikimedia Commons, Datei Logo_SRF_1.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "SRF 1", nur Name und Logo, keine Verbindung behauptet |
+| prosieben-senderlogo.webp | Wikimedia Commons, Datei ProSieben_Logo_2015.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "ProSieben", nur Name und Logo, keine Verbindung behauptet |
+| kabel-eins-doku-senderlogo.webp | Wikimedia Commons, Datei Kabel_eins_Doku_Logo_2016.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "kabel eins Doku", nur Name und Logo, keine Verbindung behauptet |
+| n-tv-senderlogo.webp | Wikimedia Commons, Datei N-tv_logo-september2017.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "n-tv", nur Name und Logo, keine Verbindung behauptet |
+| arte-senderlogo.webp | Wikimedia Commons, Datei Arte-Logo.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "arte", nur Name und Logo, keine Verbindung behauptet |
+| phoenix-senderlogo.webp | Wikimedia Commons, Datei Phoenix_Logo_2018_ohne_Claim.svg (Originallogo, Originalfarben, auf heller Kachel) | Senderlogo "phoenix", nur Name und Logo, keine Verbindung behauptet |
 
 | formuler-box-wohnzimmer-iptv-einrichten.webp | C:\pr\aagent atoumiotn\images\devices\devices-varodatic-3.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
 | iptv-box-set-top-box-fernbedienung.webp | C:\pr\aagent atoumiotn\images\devices\devices-varodatic-3.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |

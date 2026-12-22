@@ -7,7 +7,7 @@ import './globals.css';
 
 // Variable Schriften: keine Gewichtsliste angeben.
 const display = Urbanist({ subsets: ['latin'], display: 'swap', variable: '--font-display' });
-const body = Albert_Sans({ subsets: ['latin'], display: 'swap', preload: false, variable: '--font-body' });
+const body = Albert_Sans({ subsets: ['latin'], display: 'swap', variable: '--font-body' });
 
 export const metadata = {
   metadataBase: new URL(site.url),

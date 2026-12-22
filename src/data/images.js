@@ -122,6 +122,13 @@ export const logos = [
   { name: 'super-rtl-senderlogo', file: 'superrtl', label: 'Super RTL' },
   { name: 'kabel-eins-senderlogo', file: 'kabeleins', label: 'kabel eins' },
   { name: 'orf-eins-senderlogo', file: 'orf1', label: 'ORF 1' },
+  { name: 'orf-2-senderlogo', file: 'orf2', label: 'ORF 2' },
+  { name: 'srf-1-senderlogo', file: 'srf1', label: 'SRF 1' },
+  { name: 'prosieben-senderlogo', file: 'prosieben', label: 'ProSieben' },
+  { name: 'kabel-eins-doku-senderlogo', file: 'kabeleinsdoku', label: 'kabel eins Doku' },
+  { name: 'n-tv-senderlogo', file: 'ntv', label: 'n-tv' },
+  { name: 'arte-senderlogo', file: 'arte', label: 'arte' },
+  { name: 'phoenix-senderlogo', file: 'phoenix', label: 'phoenix' },
 ];
 
 // Kleine Filmplakate für den Streifen (aus der Bibliothek, mit Genehmigung des Inhabers für diese Seite): Datei -> Titel
