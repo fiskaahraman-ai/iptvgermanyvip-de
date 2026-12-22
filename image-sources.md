@@ -25,17 +25,17 @@
 | ipad-pro-iptv-tablet-app.webp | C:\pr\websits\varodatic\devices images\iPad Pro.png | Bibliotheksbild, neu zugeschnitten und auf dunkle Karte gesetzt, umgefärbt, umbenannt |
 | google-tv-chromecast-iptv-android-tv.webp | C:\pr\aagent atoumiotn\images\devices\devices-varodatic-2.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
 | iptv-app-startbildschirm-player-auswahl.webp | C:\pr\aagent atoumiotn\images\other\other-digitalizaed-3.webp | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
-| iptv-app-bedienung-auf-dem-handy.webp | C:\pr\aagent atoumiotn\images\devices\devices-varodatic-1.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
-| iptv-smarters-pro-ipad-iphone-app.webp | C:\pr\aagent atoumiotn\images\devices\devices-varodatic-1.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
+| iptv-app-bedienung-auf-dem-handy.webp | https://www.pexels.com/photo/person-holding-black-iphone-5081416/ | Pexels-Foto (freie Lizenz), ersetzt am 2026-12-22 ein KI-Bild der Bibliothek; unterer Bildteil ohne App-Symbole zugeschnitten, umbenannt, als WebP neu kodiert |
+| iptv-smarters-pro-ipad-iphone-app.webp | https://www.pexels.com/photo/looking-at-a-video-on-a-smartphone-5077421/ | Pexels-Foto (freie Lizenz), ersetzt am 2026-12-22 ein KI-Bild der Bibliothek; zugeschnitten, umbenannt, als WebP neu kodiert |
 | tivimate-einrichten-google-tv-stick-fernseher.webp | C:\pr\aagent atoumiotn\images\devices\devices-varodatic-2.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
 | smart-iptv-einrichten-smart-tv-wohnzimmer.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-zyminex-2.webp | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
-| iptv-anbieter-deutschland-vergleich-sofa.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-varodatic-2.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
+| iptv-anbieter-deutschland-vergleich-sofa.webp | https://www.pexels.com/photo/a-man-holding-a-television-remote-control-beside-a-woman-7991795/ | Pexels-Foto (freie Lizenz), ersetzt am 2026-12-22 ein KI-Bild der Bibliothek; zugeschnitten, umbenannt, als WebP neu kodiert |
 | iptv-anbieter-checkliste-haken.webp | C:\pr\aagent atoumiotn\images\other\other-zyminex-3.webp | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
 | iptv-abo-fernsehabend-sofa-laufzeit.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-fuboiptv-3.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
 | iptv-kaufen-vorbereitung-wohnzimmer.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-fuboiptv-1.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
-| iptv-4k-ultra-hd-fernseher-bild.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-varodatic-3.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
+| iptv-4k-ultra-hd-fernseher-bild.webp | https://www.pexels.com/photo/group-of-friends-cheering-a-soccer-game-at-home-36766070/ | Pexels-Foto (freie Lizenz), ersetzt am 2026-12-22 ein KI-Bild der Bibliothek; zugeschnitten, umbenannt, als WebP neu kodiert |
 | m3u-liste-deutsch-aufbau-wiedergabeliste.webp | C:\pr\aagent atoumiotn\images\other\other-digitalizaed-2.webp | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
-| ard-zdf-iptv-fernsehabend-vollprogramm.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-varodatic-5.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
+| ard-zdf-iptv-fernsehabend-vollprogramm.webp | https://www.pexels.com/photo/man-and-woman-sitting-on-couch-and-eating-popcorn-5698335/ | Pexels-Foto (freie Lizenz), ersetzt am 2026-12-22 ein KI-Bild der Bibliothek; zugeschnitten, umbenannt, als WebP neu kodiert |
 | rtl-sender-iptv-senderkacheln-sofa.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-fuboiptv-2.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
 | prosieben-iptv-abendprogramm-fernseher.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-fuboiptv-3.png | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |
 | iptv-oesterreich-deutsche-sender-fernseher.webp | C:\pr\aagent atoumiotn\images\lifestyle\lifestyle-zyminex-2.webp | Bibliotheksbild, neu zugeschnitten, umgefärbt, umbenannt |

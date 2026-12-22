@@ -37,24 +37,24 @@ export const images = [
 
   // Apps
   P('iptv-app-startbildschirm-player-auswahl', 's-apps.webp', 'IPTV App: Startbildschirm mit IPTV Player, Playlist und Einstellungen auf dem Fernseher', { crop: { left: 30, top: 20, width: 1080, height: 590 }, hue: -88, bright: 0.85 }),
-  P('iptv-app-bedienung-auf-dem-handy', 's-hand.png', 'Hand hält ein Handy im Querformat und bedient die IPTV App', { crop: { left: 400, top: 80, width: 1100, height: 619 }, hue: 0, sat: 0.8, bright: 0.85 }),
-  P('iptv-smarters-pro-ipad-iphone-app', 's-hand.png', 'IPTV Smarters Pro einrichten: Handy in der Hand, daneben ein unscharfes Spielfeld', { crop: { left: 0, top: 0, width: 1100, height: 619 }, hue: 0, sat: 0.8, bright: 0.8 }),
+  P('iptv-app-bedienung-auf-dem-handy', 's-phone-tap.jpg', 'Zwei Hände bedienen ein Smartphone über einem Holztisch, ein Finger tippt aufs Display', { crop: { left: 0, top: 1080, width: 1600, height: 900 }, hue: 0, sat: 0.9, bright: 0.9 }),
+  P('iptv-smarters-pro-ipad-iphone-app', 's-phone-landscape.jpg', 'IPTV Smarters Pro einrichten: iPhone im Querformat mit laufendem Film in beiden Händen', { crop: { left: 300, top: 200, width: 1300, height: 731 }, hue: 0, sat: 0.9, bright: 0.92 }),
   P('tivimate-einrichten-google-tv-stick-fernseher', 's-chromecast.png', 'TiviMate einrichten: Google-TV-Stick, Kabel und Fernbedienung auf dunklem Schiefer', { crop: { left: 0, top: 380, width: 1024, height: 576 }, bright: 0.95 }),
   P('ibo-player-einrichten-lg-samsung-fernseher', 's-two-tv.webp', 'IBO Player einrichten: Fernseher von Samsung und LG mit dem Startbildschirm der Wiedergabeliste', { crop: { left: 60, top: 0, width: 1500, height: 844 }, hue: -88 }),
   P('smart-iptv-einrichten-smart-tv-wohnzimmer', 's-life7.webp', 'Smart IPTV einrichten: Fernseher mit Senderkacheln in einem dunklen Wohnzimmer', { crop: { left: 0, top: 20, width: 1120, height: 630 }, bright: 0.85 }),
 
   // Kaufen, Abo, 4K, Anbieter
-  P('iptv-anbieter-deutschland-vergleich-sofa', 's-life4.png', 'IPTV Anbieter Deutschland vergleichen: Paar zeigt auf einen Fernseher mit Begrüßungsbildschirm', { crop: { left: 0, top: 0, width: 1672, height: 941 }, bright: 0.8 }),
+  P('iptv-anbieter-deutschland-vergleich-sofa', 's-couple-remote.jpg', 'IPTV Anbieter Deutschland vergleichen: Paar auf gelbem Sofa, er richtet die Fernbedienung auf den Fernseher', { crop: { left: 0, top: 90, width: 1800, height: 1012 }, sat: 0.9, bright: 0.88 }),
   P('iptv-anbieter-checkliste-haken', 's-list.webp', 'Checkliste mit Haken und Kreuzen als Prüfhilfe für die Wahl eines IPTV Anbieters', { crop: { left: 0, top: 0, width: 1672, height: 941 }, hue: -88, bright: 0.85 }),
   P('iptv-abo-fernsehabend-sofa-laufzeit', 's-life3.png', 'Ein Sofa, ein großer Fernseher und Senderkacheln am Abend für Ihr IPTV Abo', { crop: { left: 0, top: 40, width: 1536, height: 864 }, bright: 0.85 }),
   P('iptv-kaufen-vorbereitung-wohnzimmer', 's-life1.png', 'IPTV kaufen: Frau im Wohnzimmer prüft Handy und Laptop vor dem Fernseher', { crop: { left: 0, top: 180, width: 1024, height: 576 }, bright: 0.85 }),
-  P('iptv-4k-ultra-hd-fernseher-bild', 's-life5.png', 'IPTV 4K: Mann schaut abends auf einen sehr großen Fernseher mit Stadionbild in Ultra HD', { crop: { left: 0, top: 0, width: 1672, height: 941 }, bright: 0.85 }),
+  P('iptv-4k-ultra-hd-fernseher-bild', 's-friends-match.jpg', 'IPTV 4K: Freunde jubeln auf dem Sofa bei einem Fußballspiel, auf dem Tisch Pizza und Snacks', { crop: { left: 0, top: 0, width: 1800, height: 1012 }, sat: 0.9, bright: 0.85 }),
   P('iptv-4k-senderkacheln-uhd-oberflaeche', 's-tiles.webp', 'Player-Oberfläche mit Kacheln für Sender und Filme, die in hoher Auflösung laufen', { crop: { left: 0, top: 0, width: 1200, height: 630 }, hue: -88, bright: 0.85 }),
   P('m3u-liste-deutsch-aufbau-wiedergabeliste', 's-m3u.webp', 'M3U Liste deutsch: Wiedergabeliste mit Gruppen Nachrichten und Bildung auf dem Fernseher', { crop: { left: 0, top: 0, width: 1200, height: 675 }, hue: -88, bright: 0.8 }),
 
   // Sender, DACH
   P('deutsche-sender-iptv-senderliste-kacheln', 's-tiles.webp', 'Deutsche Sender IPTV als Kacheln in der Senderliste eines Players auf dem Fernseher', { crop: { left: 200, top: 40, width: 900, height: 506 }, hue: -88, bright: 0.85 }),
-  P('ard-zdf-iptv-fernsehabend-vollprogramm', 's-life6.png', 'ARD ZDF IPTV: Mann sieht abends mit einer Schale Popcorn auf eine große Senderliste', { crop: { left: 0, top: 0, width: 1672, height: 941 }, bright: 0.85 }),
+  P('ard-zdf-iptv-fernsehabend-vollprogramm', 's-evening-popcorn.jpg', 'ARD ZDF IPTV: älteres Paar sitzt abends mit einem Becher Popcorn auf dem grauen Sofa', { crop: { left: 0, top: 150, width: 1800, height: 1012 }, sat: 0.92, bright: 0.88 }),
   P('rtl-sender-iptv-senderkacheln-sofa', 's-life2.png', 'RTL Sender IPTV: Paar auf dem Sofa vor einem Fernseher mit bunten Senderkacheln', { crop: { left: 0, top: 150, width: 1024, height: 576 }, bright: 0.85 }),
   P('prosieben-iptv-abendprogramm-fernseher', 's-life3.png', 'ProSieben IPTV: Sofa, Couchtisch und Fernseher mit Programmkacheln am Abend', { crop: { left: 200, top: 100, width: 1200, height: 675 }, hue: 12, bright: 0.85 }),
   P('nachrichtensender-iptv-morgen-wohnzimmer', 's-family.webp', 'Nachrichtensender IPTV: Familie im Wohnzimmer vor einem Fernseher mit Nachrichten', { crop: { left: 0, top: 0, width: 1463, height: 823 }, sat: 0.8, bright: 0.95, hue: 8 }),
